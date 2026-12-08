@@ -42,6 +42,7 @@
     "Application.BellmanFordAlgorithm.executor": "Run",
     "Application.BinarySubArrayWithSum.executor": "Run",
     "Application.BipartiteGraph.executor": "Debug",
+    "Application.BridgesInGraph.executor": "Debug",
     "Application.CheapestFlightWIthInKStops.executor": "Run",
     "Application.CheckIfArrayIsAMinHeap.executor": "Run",
     "Application.ConnectedComponents.executor": "Run",
@@ -49,6 +50,7 @@
     "Application.CountPrimeNumbersInRange.executor": "Run",
     "Application.CourseSchedule_I.executor": "Run",
     "Application.CourseSchedule_II.executor": "Run",
+    "Application.DFS_Recursion.executor": "Run",
     "Application.DetectACycleInDirectedGraph.executor": "Run",
     "Application.DetectACycleInUndirectedGraph.executor": "Run",
     "Application.DijkstrasAlgo.executor": "Debug",
@@ -66,6 +68,7 @@
     "Application.InfixToPostfix.executor": "Run",
     "Application.InfixToPrefix.executor": "Debug",
     "Application.KahnsAlgo_topologicalSort.executor": "Run",
+    "Application.KosarajusAlgorithm.executor": "Run",
     "Application.KthLargestElementInAnArray.executor": "Debug",
     "Application.KthSmallestElementInAnArray.executor": "Run",
     "Application.LFUCache.executor": "Run",
@@ -75,6 +78,7 @@
     "Application.LongestSubStringWIthAtMostKDistinctChars.executor": "Run",
     "Application.LongestSubStringWithoutRepeatingChars.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.MakingALargeIsland.executor": "Run",
     "Application.MaxConsecutiveOnesIII.executor": "Run",
     "Application.MaximumPointsObtainedFromCards.executor": "Run",
     "Application.MaximumRectangles.executor": "Run",
@@ -84,6 +88,7 @@
     "Application.MinimumMultiplicationsToReachEnd.executor": "Run",
     "Application.MinimumWindowSubSequence.executor": "Run",
     "Application.MinimumWindowSubString.executor": "Run",
+    "Application.MostStonesRemovedWithSameRowORColumn.executor": "Run",
     "Application.NetworkDelayTime.executor": "Run",
     "Application.NextGreaterElement.executor": "Run",
     "Application.NextGreaterElementII.executor": "Run",
@@ -368,6 +373,16 @@
           <url>file://$PROJECT_DIR$/src/com/dsa/Graph_DFS_BFS/NumberOfIslandsII.java</url>
           <line>9</line>
           <option name="timeStamp" value="109" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/com/dsa/Graph_DFS_BFS/MostStonesRemovedWithSameRowORColumn.java</url>
+          <line>7</line>
+          <option name="timeStamp" value="120" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/com/dsa/Graph_DFS_BFS/BridgesInGraph.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="125" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
